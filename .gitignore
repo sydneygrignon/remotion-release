@@ -1,0 +1,13 @@
+node_modules/
+out/
+dist/
+coverage/
+.cache/
+.remotion/
+.remotion-release-*/
+*.tgz
+.DS_Store
+.env*
+.npmrc
+*.pem
+*.key

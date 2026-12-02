@@ -1,0 +1,37 @@
+{
+  "name": "remotion-release",
+  "version": "0.1.0",
+  "description": "A little utility for exporting and archiving Remotion projects.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "remotion-release": "src/cli.mjs"
+  },
+  "files": [
+    "src",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "remotion",
+    "video",
+    "prores",
+    "archive"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sydneygrignon/remotion-release.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sydneygrignon/remotion-release/issues"
+  }
+}
